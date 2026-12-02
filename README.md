@@ -205,6 +205,9 @@ DocuMind-AI/
 └── README.md
 
 ```
+<img width="1361" height="641" alt="image" src="https://github.com/user-attachments/assets/7d3fecc1-263f-49bc-af98-ac1e2a36b0a6" />
+<img width="1364" height="676" alt="image" src="https://github.com/user-attachments/assets/eda27fae-d659-484f-8540-c118775a5a6e" />
+<img width="1361" height="641" alt="image" src="https://github.com/user-attachments/assets/f9ec5eed-a015-43ae-8887-8ca271606964" />
 
 
 
