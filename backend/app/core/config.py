@@ -59,11 +59,13 @@ class Settings(BaseSettings):
         return os.path.exists(self.TESSERACT_CMD)
 
     @property
-    def is_poppler_configured(self) -> bool:
-        """Checks if the poppler path is specified and exists."""
-        if not self.POPPLER_PATH.strip():
-            return False
+def is_poppler_configured(self) -> bool:
+    """Checks if Poppler utilities are available."""
+    if self.POPPLER_PATH.strip():
         return os.path.exists(self.POPPLER_PATH)
+
+    from shutil import which
+    return which("pdfinfo") is not None and which("pdftoppm") is not None
 
     @property
     def masked_mongodb_uri(self) -> str:
